@@ -1,8 +1,7 @@
 # SECURITY-FIXES — FlyBook
  
 Remediations for the findings in the security assessment report.
-Group: **[dit fulde navn]** and **Luka [efternavn]**.
- 
+
 Each section shows the **vulnerable code**, **why it is a problem**, and **the fix**.
 The `hardening` branch contains the applied changes; compare it against `main` to see the full diff.
  
